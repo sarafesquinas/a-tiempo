@@ -1,0 +1,38 @@
+A TIEMPO — VERSIÓN INDEPENDIENTE CON SINCRONIZACIÓN
+
+No requiere ChatGPT, una suscripción, ni un servicio de pago. La web y la app instalada comparten tus datos mediante tu repositorio privado de GitHub, cifrados antes de salir del dispositivo. Puedes usar el plan local aunque la sincronización no esté disponible. La oferta gratuita de un proveedor puede cambiar en el futuro; conserva tu código y tus copias.
+
+PASO 1. PUBLICAR LA WEB GRATIS (desde un ordenador)
+- Si no tienes cuenta de GitHub, crea una cuenta gratuita en github.com.
+- Crea un repositorio público llamado a-tiempo. Inicialízalo con README.
+- Descomprime este ZIP. En el repositorio, Add file > Upload files; sube los archivos del ZIP (no subas el ZIP ni tu copia personal). Commit changes.
+- Settings > Pages > Source: Deploy from a branch. Branch: main, / (root), Save. Espera la URL que aparece.
+- Abre la URL publicada. No uses la vista previa de un archivo ni una página privada del repositorio.
+
+PASO 2. CREAR ALMACÉN PRIVADO PARA SINCRONIZAR
+- Crea un SEGUNDO repositorio, llamado a-tiempo-datos, eligiendo Private y Add a README.
+- En tu perfil de GitHub, Settings > Developer settings > Personal access tokens > Fine-grained tokens, Generate new token.
+- Dale un nombre como A tiempo móvil, una fecha de caducidad razonable y selecciona únicamente el repositorio privado a-tiempo-datos. En Repository permissions, Contents: Read and write. No concedas otros permisos; Metadata de lectura se añade automáticamente.
+- Genera el token y cópialo directamente en el diálogo Conectar sincronización del planner. No lo compartas en chat, correo ni repositorios. No uses un token clásico.
+- En el planner, pon usuario/a-tiempo-datos y elige una frase de cifrado de al menos 12 caracteres. Guárdala en un gestor de contraseñas seguro. Elige Recordar conexión en este dispositivo personal si quieres sincronización automática. El token y la frase se almacenan localmente para conectar, nunca en el archivo de copia ni en el repositorio.
+- En el otro dispositivo, abre el planner, configura la misma ruta de repositorio, un token del mismo repositorio (preferiblemente un token propio para cada dispositivo) y la misma frase de cifrado.
+- Con la app abierta y conexión a internet, sincroniza tras un cambio o revisa otros cambios periódicamente. Si los dos dispositivos modifican datos antes de sincronizar, pide elegir qué versión conservar y descarga un respaldo de la descartada. Si el token caduca, renueva la conexión; en ningún caso necesitas comprar un plan.
+
+PASO 3. INSTALAR EN ANDROID
+- Abre la URL publicada en Chrome, no desde un visor embebido. Pulsa Instalar app en el planner cuando aparezca o elige Instalar aplicación en el menú ⋮ de Chrome.
+- Elige Instalar, no Crear acceso directo. Se abrirá en modo independiente desde su icono.
+- La primera apertura necesita internet; después la aplicación puede abrirse sin conexión, con datos locales. La sincronización necesita internet.
+- En ordenador, abre la misma URL.
+
+CITAS Y TAREAS
+- Al añadir una tarea flexible, elige su hora inicial y duración. Esa hora deseada no cambia; solo cambia el bloque planificado si te retrasas o se solapa con una cita fija.
+- Declara una cita fija para conservar su hora inamovible. Completa o inicia tareas para que el reajuste no mueva lo ya realizado.
+- Google Calendar mantiene la importación y exportación .ics; no hay autorización directa de Calendar habilitada.
+
+SEGURIDAD
+- El repositorio de código es público; el repositorio de datos debe ser privado.
+- La sincronización comprueba que el repositorio sea privado y cifra el documento mediante AES-GCM con clave derivada de tu frase.
+- GitHub conserva historial de versiones cifradas. No publiques tus copias JSON personales.
+- No compartas tu token ni frase, y no uses la opción de recordar en dispositivos compartidos.
+- Si olvidas la frase, necesitarás una copia local para comenzar otra sincronización.
+- Usa Copia de seguridad para exportar todos tus días y recuperar un plan en otra versión. Conserva este ZIP para poder cambiar de alojamiento.
